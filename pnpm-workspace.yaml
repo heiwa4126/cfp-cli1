@@ -3,4 +3,4 @@ onlyBuiltDependencies:
   - sharp
   - workerd
 overrides:
-  ws@>=8.0.0 <8.23.0: '>=8.23.0'
+  ws@>=8.0.0 <8.23.0: ">=8.23.0"
